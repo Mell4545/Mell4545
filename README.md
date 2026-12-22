@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there! 👋
 
-<!--
-**Mell4545/Mell4545** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Industrial Engineering student with a passion for programming, technology, and problem-solving.
 
-Here are some ideas to get you started:
+### 💻 Technical Skills
+- Python
+- SQL & MySQL
+- HTML & CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎓 Education & Certificates
+- Industrial Engineering Student
+- Advanced Python Programming Certificate
+- Farsian Institute | Technical and Vocational Training Organization
+
+### 🚀 Currently Exploring
+- Artificial Intelligence
+- Software Development
+- Technology and Industrial Engineering
+
+### 🎯 My Goals
+- Build practical and meaningful projects.
+- Develop my skills in AI and programming.
+- Explore the intersection of technology and Industrial Engineering.
+
+### 🌱 A Little More About Me
+I enjoy learning new technologies, solving problems, and turning ideas into real projects.
+
+Thanks for visiting my profile! ✨
