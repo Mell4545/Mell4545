@@ -47,14 +47,12 @@ Thanks for visiting my profile! ✨
 
 ## 🐥 Meet Taku — My Little Coding Buddy!
 
+## 💻 Coding Taku
+
 <p align="center">
-  <img src="coco-walk.gif" width="150" alt="Taku walking">
+  <img src="taku-coding.gif" width="220" alt="Taku coding">
 </p>
 
 <p align="center">
-  *Chief Happiness Officer 🐤*
-</p>
-
-<p align="center">
-  Always cheering me up while I code! 💛
+  Small Bird, Big Dreams. 🐥
 </p>
