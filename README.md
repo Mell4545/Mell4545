@@ -1,28 +1,35 @@
-# Hi there! 👋
+# Hi there! 👋 I'm Bahar
 
-I'm an Industrial Engineering student with a passion for programming, technology, and problem-solving.
+I'm an Industrial Engineering student passionate about programming, technology, and problem-solving. I enjoy building practical projects and exploring how technology can solve real-world problems.
 
 ### 💻 Technical Skills
-- Python
-- SQL & MySQL
-- HTML & CSS
+
+- **Programming:** Python
+- **Web Development:** Django, HTML, CSS
+- **Database:** SQL, MySQL
+- **Tools:** Git, GitHub
 
 ### 🎓 Education & Certificates
+
 - Industrial Engineering Student
 - Advanced Python Programming Certificate
 - Farsian Institute | Technical and Vocational Training Organization
 
 ### 🚀 Currently Exploring
+
 - Artificial Intelligence
-- Software Development
-- Technology and Industrial Engineering
+- Advanced Software Development
+- Data and Technology in Industrial Engineering
 
 ### 🎯 My Goals
-- Build practical and meaningful projects.
-- Develop my skills in AI and programming.
-- Explore the intersection of technology and Industrial Engineering.
+
+- Build practical and meaningful software projects.
+- Expand my knowledge of Artificial Intelligence.
+- Combine programming with Industrial Engineering.
+- Pursue international academic and professional opportunities.
 
 ### 🌱 A Little More About Me
-I enjoy learning new technologies, solving problems, and turning ideas into real projects.
+
+I enjoy learning new technologies, solving challenging problems, and turning ideas into real-world projects.
 
 Thanks for visiting my profile! ✨
