@@ -2,12 +2,16 @@
 
 I'm an Industrial Engineering student passionate about programming, technology, and problem-solving. I enjoy building practical projects and exploring how technology can solve real-world problems.
 
-### 💻 Technical Skills
+### 💻 Tech Stack
 
-- **Programming:** Python
-- **Web Development:** Django, HTML, CSS
-- **Database:** SQL, MySQL
-- **Tools:** Git, GitHub
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,django,html,css,mysql,git,github,vscode" />
+</p>
+
+**Programming:** Python  
+**Web Development:** Django, HTML, CSS  
+**Database:** SQL, MySQL  
+**Tools:** Git, GitHub, VS Code
 
 ### 🎓 Education & Certificates
 
