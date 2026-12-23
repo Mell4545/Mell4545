@@ -45,7 +45,7 @@ Thanks for visiting my profile! ✨
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mell4545&layout=compact&theme=tokyonight" height="165" />
 </p>
 
-## 🐥 Meet Coco!
+## 🐥 Meet Taku!
 
 <p align="center">
   <img src="coco-walk.gif" width="180">
