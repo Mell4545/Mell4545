@@ -45,8 +45,12 @@ Thanks for visiting my profile! ✨
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mell4545&layout=compact&theme=tokyonight" height="165" />
 </p>
 
-## 🐥 Meet Taku!
+## 🐥 Taku's GitHub Adventure
 
 <p align="center">
-  <img src="coco-walk.gif" width="180">
+  <img src="coco-walk.gif" width="150" alt="Taku walking">
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/Mell4545" alt="Bahar's GitHub Contribution Chart">
 </p>
