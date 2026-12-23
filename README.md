@@ -37,3 +37,10 @@ I'm an Industrial Engineering student passionate about programming, technology, 
 I enjoy learning new technologies, solving challenging problems, and turning ideas into real-world projects.
 
 Thanks for visiting my profile! ✨
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Mell4545&show_icons=true&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mell4545&layout=compact&theme=tokyonight" height="165" />
+</p>
